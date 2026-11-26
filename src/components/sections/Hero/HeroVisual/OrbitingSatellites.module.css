@@ -47,7 +47,7 @@
   pointer-events: none;
 }
 
-/* Individual Orbital Spokes at 0°, 90°, 180°, 270° */
+/* Individual Orbital Spokes at 0°, 60°, 120°, 180°, 240°, 300° */
 .orbitSpoke {
   position: absolute;
   top: 50%;
@@ -62,16 +62,24 @@
   transform: translate(-50%, -50%) rotate(0deg) translateY(-295px);
 }
 
-.spoke_90 {
-  transform: translate(-50%, -50%) rotate(90deg) translateY(-295px);
+.spoke_60 {
+  transform: translate(-50%, -50%) rotate(60deg) translateY(-295px);
+}
+
+.spoke_120 {
+  transform: translate(-50%, -50%) rotate(120deg) translateY(-295px);
 }
 
 .spoke_180 {
   transform: translate(-50%, -50%) rotate(180deg) translateY(-295px);
 }
 
-.spoke_270 {
-  transform: translate(-50%, -50%) rotate(270deg) translateY(-295px);
+.spoke_240 {
+  transform: translate(-50%, -50%) rotate(240deg) translateY(-295px);
+}
+
+.spoke_300 {
+  transform: translate(-50%, -50%) rotate(300deg) translateY(-295px);
 }
 
 /* Counter-rotator to keep the satellite oriented upright while revolving */
@@ -187,9 +195,11 @@
     height: 530px;
   }
   .spoke_0 { transform: translate(-50%, -50%) rotate(0deg) translateY(-265px); }
-  .spoke_90 { transform: translate(-50%, -50%) rotate(90deg) translateY(-265px); }
+  .spoke_60 { transform: translate(-50%, -50%) rotate(60deg) translateY(-265px); }
+  .spoke_120 { transform: translate(-50%, -50%) rotate(120deg) translateY(-265px); }
   .spoke_180 { transform: translate(-50%, -50%) rotate(180deg) translateY(-265px); }
-  .spoke_270 { transform: translate(-50%, -50%) rotate(270deg) translateY(-265px); }
+  .spoke_240 { transform: translate(-50%, -50%) rotate(240deg) translateY(-265px); }
+  .spoke_300 { transform: translate(-50%, -50%) rotate(300deg) translateY(-265px); }
 }
 
 @media (max-width: 992px) {
@@ -198,9 +208,11 @@
     height: 460px;
   }
   .spoke_0 { transform: translate(-50%, -50%) rotate(0deg) translateY(-230px); }
-  .spoke_90 { transform: translate(-50%, -50%) rotate(90deg) translateY(-230px); }
+  .spoke_60 { transform: translate(-50%, -50%) rotate(60deg) translateY(-230px); }
+  .spoke_120 { transform: translate(-50%, -50%) rotate(120deg) translateY(-230px); }
   .spoke_180 { transform: translate(-50%, -50%) rotate(180deg) translateY(-230px); }
-  .spoke_270 { transform: translate(-50%, -50%) rotate(270deg) translateY(-230px); }
+  .spoke_240 { transform: translate(-50%, -50%) rotate(240deg) translateY(-230px); }
+  .spoke_300 { transform: translate(-50%, -50%) rotate(300deg) translateY(-230px); }
   .labelSub {
     display: none;
   }

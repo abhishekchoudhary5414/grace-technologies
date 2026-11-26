@@ -8,18 +8,18 @@
       "website": "https://gracetechnologies.uk",
       "websiteDisplay": "www.gracetechnologies.uk",
       "addressLines": [
-        "398 Whalebone Lane South",
-        "Romford, Greater London",
-        "RM6 6HP, England"
+        "48 Barn Hill",
+        "Wembley, Greater London",
+        "England, HA9 9LF"
       ],
       "email": "contact@gracetechnologies.uk",
       "phone": "+44 7440007332",
       "timezone": "GMT / BST (London)",
       "jurisdiction": "England & Wales",
       "coordinates": {
-        "lat": "51.5760° N",
-        "lng": "0.1480° E",
-        "label": "LONDON // ROMFORD"
+        "lat": "51.5665° N",
+        "lng": "0.2810° W",
+        "label": "LONDON // WEMBLEY"
       }
     },
     "india": {

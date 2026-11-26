@@ -82,7 +82,7 @@ export function constructMetadata({
     },
     other: {
       'geo.region': 'GB-LND',
-      'geo.placename': 'Romford, Greater London',
+      'geo.placename': 'Wembley, Greater London',
       'geo.position': `${SEO_CONFIG.contact.uk.geo.latitude};${SEO_CONFIG.contact.uk.geo.longitude}`,
       ICBM: `${SEO_CONFIG.contact.uk.geo.latitude}, ${SEO_CONFIG.contact.uk.geo.longitude}`,
     },

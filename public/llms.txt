@@ -3,7 +3,7 @@
 > A UK-led technology and digital engineering partner delivering enterprise Website Development, AI Automation, Merchant Account Management, and Digital Marketing (SEO/GEO/AEO) solutions for growing businesses.
 
 Website: https://www.gracetechnologies.uk
-Headquarters: 398 Whalebone Lane South, Romford, Greater London, RM6 6HP, United Kingdom
+Headquarters: 48 Barn Hill, Wembley, Greater London, England, HA9 9LF
 Contact: contact@gracetechnologies.uk | +44 7407 268125
 Technology Delivery Partner: Ank Square Pvt. Ltd., Patna, Bihar, India (contact@anksquare.com)
 
@@ -62,10 +62,10 @@ Grace Technologies operates a bilateral technology delivery alliance:
 
 ### United Kingdom (Headquarters)
 - Company: Grace Technologies
-- Address: 398 Whalebone Lane South, Romford, Greater London, RM6 6HP, England
+- Address: 48 Barn Hill, Wembley, Greater London, England, HA9 9LF
 - Phone: +44 7407 268125
 - Email: contact@gracetechnologies.uk
-- Coordinates: Latitude 51.576, Longitude 0.148
+- Coordinates: Latitude 51.5665, Longitude -0.281
 
 ### India (Technology Partner)
 - Company: Ank Square Pvt. Ltd.

@@ -1,7 +1,12 @@
 import { MetadataRoute } from 'next';
 import { SEO_CONFIG } from '@/lib/seo/config';
+import { getSitemapIds } from '@/lib/seo/sitemap';
 
 export default function robots(): MetadataRoute.Robots {
+  const sitemapUrls = getSitemapIds().map(
+    (id) => `${SEO_CONFIG.siteUrl}/sitemap/${id}.xml`
+  );
+
   return {
     rules: [
       {
@@ -40,6 +45,7 @@ export default function robots(): MetadataRoute.Robots {
     ],
     sitemap: [
       `${SEO_CONFIG.siteUrl}/sitemap.xml`,
+      ...sitemapUrls,
       `${SEO_CONFIG.siteUrl}/feed.xml`,
     ],
     host: SEO_CONFIG.siteUrl,

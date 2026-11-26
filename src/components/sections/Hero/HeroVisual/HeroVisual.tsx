@@ -24,7 +24,7 @@ export default function HeroVisual() {
       {/* Center 3D Digital Earth Globe with Equatorial Ring & Lighting */}
       <DigitalGlobe activePlatform={activePlatform} />
 
-      {/* 4 Satellites revolving in a circular orbit around the globe */}
+      {/* 6 Satellites revolving in a circular orbit around the globe */}
       <OrbitingSatellites
         activePlatform={activePlatform}
         onHover={setActivePlatform}

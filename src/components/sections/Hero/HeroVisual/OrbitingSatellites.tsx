@@ -10,8 +10,8 @@ export interface SatelliteData {
   title: string;
   subtitle: string;
   href: string;
-  icon: 'code' | 'trending' | 'cart' | 'ai';
-  orbitAngleDeg: number; // 0 (Top), 90 (Right), 180 (Bottom), 270 (Left)
+  icon: 'code' | 'mobile' | 'software' | 'trending' | 'cart' | 'ai';
+  orbitAngleDeg: number; // 0, 60, 120, 180, 240, 300
 }
 
 const satellites: SatelliteData[] = [
@@ -24,12 +24,28 @@ const satellites: SatelliteData[] = [
     orbitAngleDeg: 0,
   },
   {
+    id: 'app-development',
+    title: 'APP DEVELOPMENT',
+    subtitle: 'iOS, Android & Cross-Platform',
+    href: '/services/app-development',
+    icon: 'mobile',
+    orbitAngleDeg: 60,
+  },
+  {
+    id: 'software-development',
+    title: 'SOFTWARE DEVELOPMENT',
+    subtitle: 'Enterprise Cloud & SaaS',
+    href: '/services/software-development',
+    icon: 'software',
+    orbitAngleDeg: 120,
+  },
+  {
     id: 'digital-marketing',
     title: 'DIGITAL MARKETING',
     subtitle: 'Growth & Performance',
     href: '/services/digital-marketing',
     icon: 'trending',
-    orbitAngleDeg: 90,
+    orbitAngleDeg: 180,
   },
   {
     id: 'ai-automation',
@@ -37,7 +53,7 @@ const satellites: SatelliteData[] = [
     subtitle: 'Intelligent Workflows',
     href: '/services/ai-automation',
     icon: 'ai',
-    orbitAngleDeg: 180,
+    orbitAngleDeg: 240,
   },
   {
     id: 'merchant-account-management',
@@ -45,7 +61,7 @@ const satellites: SatelliteData[] = [
     subtitle: 'Payments & Business Operations',
     href: '/services/merchant-account-management',
     icon: 'cart',
-    orbitAngleDeg: 270,
+    orbitAngleDeg: 300,
   },
 ];
 

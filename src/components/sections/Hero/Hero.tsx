@@ -81,8 +81,8 @@ export default function Hero() {
               </div>
               <div className={styles.metricDivider} />
               <div className={styles.metricItem}>
-                <span className={styles.metricNum}>4 Pillars</span>
-                <span className={styles.metricLabel}>Web, Merchant, AI & Growth</span>
+                <span className={styles.metricNum}>6 Pillars</span>
+                <span className={styles.metricLabel}>Web, App, Software, Merchant, AI & Growth</span>
               </div>
               <div className={styles.metricDivider} />
               <div className={styles.metricItem}>
@@ -92,7 +92,7 @@ export default function Hero() {
             </motion.div>
           </div>
 
-          {/* RIGHT SIDE: Interactive 4-Platform Connected Technology Visual */}
+          {/* RIGHT SIDE: Interactive 6-Platform Connected Technology Visual */}
           <div className={styles.rightCol}>
             <motion.div
               initial={{ opacity: 0, scale: 0.94 }}

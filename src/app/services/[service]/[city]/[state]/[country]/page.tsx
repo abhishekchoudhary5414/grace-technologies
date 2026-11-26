@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { connection } from 'next/server';
@@ -88,7 +88,15 @@ export async function generateMetadata({ params }: LocationPageProps): Promise<M
   };
 }
 
-export default async function LocationServicePage({ params }: LocationPageProps) {
+export default function LocationServicePage({ params }: LocationPageProps) {
+  return (
+    <Suspense fallback={null}>
+      <LocationServiceContent params={params} />
+    </Suspense>
+  );
+}
+
+async function LocationServiceContent({ params }: LocationPageProps) {
   // Indicate rendering should wait for an incoming user request, making the route fully dynamic on demand
   await connection();
 

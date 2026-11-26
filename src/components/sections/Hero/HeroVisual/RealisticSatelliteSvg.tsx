@@ -4,7 +4,7 @@ import React from 'react';
 import styles from './RealisticSatelliteSvg.module.css';
 
 interface RealisticSatelliteSvgProps {
-  iconType: 'code' | 'trending' | 'cart' | 'ai';
+  iconType: 'code' | 'mobile' | 'software' | 'trending' | 'cart' | 'ai';
   isActive: boolean;
 }
 
@@ -187,6 +187,92 @@ export default function RealisticSatelliteSvg({
           strokeLinecap="round"
           strokeLinejoin="round"
         />
+      )}
+      {iconType === 'mobile' && (
+        <g>
+          <rect
+            x="76"
+            y="43.5"
+            width="8"
+            height="13"
+            rx="1.5"
+            stroke="var(--color-accent)"
+            strokeWidth="1.3"
+          />
+          <line
+            x1="78.5"
+            y1="54"
+            x2="81.5"
+            y2="54"
+            stroke="var(--color-accent)"
+            strokeWidth="1.2"
+            strokeLinecap="round"
+          />
+        </g>
+      )}
+      {iconType === 'software' && (
+        <g>
+          <rect
+            x="74"
+            y="44.5"
+            width="12"
+            height="11"
+            rx="1.5"
+            stroke="var(--color-accent)"
+            strokeWidth="1.3"
+          />
+          <line x1="74" y1="48" x2="86" y2="48" stroke="var(--color-accent)" strokeWidth="1.1" />
+          <path
+            d="M 77 51 L 79 52.5 L 77 54 M 81 54 H 83.5"
+            stroke="var(--color-accent)"
+            strokeWidth="1.1"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </g>
+      )}
+      {iconType === 'mobile' && (
+        <g>
+          <rect
+            x="76"
+            y="43.5"
+            width="8"
+            height="13"
+            rx="1.5"
+            stroke="var(--color-accent)"
+            strokeWidth="1.3"
+          />
+          <line
+            x1="78.5"
+            y1="54"
+            x2="81.5"
+            y2="54"
+            stroke="var(--color-accent)"
+            strokeWidth="1.2"
+            strokeLinecap="round"
+          />
+        </g>
+      )}
+      {iconType === 'software' && (
+        <g>
+          <rect
+            x="74"
+            y="44.5"
+            width="12"
+            height="11"
+            rx="1.5"
+            stroke="var(--color-accent)"
+            strokeWidth="1.3"
+          />
+          <line x1="74" y1="48" x2="86" y2="48" stroke="var(--color-accent)" strokeWidth="1.1" />
+          <path
+            d="M 77 51 L 79 52.5 L 77 54 M 81 54 H 83.5"
+            stroke="var(--color-accent)"
+            strokeWidth="1.1"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </g>
       )}
       {iconType === 'trending' && (
         <path

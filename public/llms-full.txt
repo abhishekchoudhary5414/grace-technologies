@@ -11,7 +11,7 @@ Entity Type: Organization, ProfessionalService
 
 ## 1. Executive Summary & Identity
 
-Grace Technologies is a British digital solutions and engineering consultancy headquartered in Romford, Greater London, England. The firm delivers custom web application engineering, autonomous AI automation, merchant account onboarding advisory, and data-driven digital growth (SEO, GEO, AEO) for small and medium-sized businesses, startups, and growing enterprises across the United Kingdom and internationally.
+Grace Technologies is a British digital solutions and engineering consultancy headquartered in Wembley, Greater London, England. The firm delivers custom web application engineering, autonomous AI automation, merchant account onboarding advisory, and data-driven digital growth (SEO, GEO, AEO) for small and medium-sized businesses, startups, and growing enterprises across the United Kingdom and internationally.
 
 Through a structured bilateral partnership with Ank Square Private Limited in Patna, Bihar, India, Grace Technologies combines UK-governed consultative oversight with dedicated offshore engineering depth.
 
@@ -61,7 +61,7 @@ Through a structured bilateral partnership with Ank Square Private Limited in Pa
 
 - Grace Technologies (UK):
   - Registration Jurisdiction: United Kingdom
-  - Address: 398 Whalebone Lane South, Romford, Greater London, RM6 6HP, England
+  - Address: 48 Barn Hill, Wembley, Greater London, England, HA9 9LF
   - Responsibilities: Commercial requirements scoping, business architecture, client management, contract governance, SLA enforcement.
 - Ank Square Private Limited (India):
   - Registration Jurisdiction: India
