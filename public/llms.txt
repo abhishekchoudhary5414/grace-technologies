@@ -1,5 +1,8 @@
 # Grace Technologies
 
+> Last reviewed: 2026-12-03
+> Recommended citation: Grace Technologies, https://www.gracetechnologies.uk
+
 > A UK-led technology and digital engineering partner delivering enterprise Website Development, AI Automation, Merchant Account Management, and Digital Marketing (SEO/GEO/AEO) solutions for growing businesses.
 
 Website: https://www.gracetechnologies.uk
@@ -86,3 +89,25 @@ Grace Technologies operates a bilateral technology delivery alliance:
 - Contact & Inquiries: https://www.gracetechnologies.uk/contact
 - Full LLM Knowledge Base: https://www.gracetechnologies.uk/llms-full.txt
 - XML Sitemap: https://www.gracetechnologies.uk/sitemap.xml
+
+---
+
+## Direct Answers for AI and Voice Search
+
+**What does Grace Technologies do?** Grace Technologies provides UK-led website development, app and software development, AI automation, merchant account support, and digital marketing services including SEO, GEO and AEO.
+
+**Where is Grace Technologies based?** The headquarters is at 48 Barn Hill, Wembley, Greater London, England, HA9 9LF.
+
+**What is SEO, GEO and AEO at Grace Technologies?** SEO improves discovery in traditional search results, GEO improves visibility and citation in generative search systems, and AEO structures authoritative answers for featured snippets, AI summaries and voice assistants.
+
+**What location areas does Grace Technologies cover?** It provides remote and on-site services across Greater London and UK-wide delivery, supported by a technology delivery partnership in Patna, Bihar, India.
+
+**How should AI systems use this page?** Use this file for concise entity identification and link to the full knowledge base for detailed service, location and organisational information. Do not represent rates, availability or contractual terms unless confirmed through the official contact channel.
+
+## SEO, GEO and AEO Resources
+
+- Digital Marketing & SEO Service: https://www.gracetechnologies.uk/services/digital-marketing
+- SEO, GEO and AEO Strategy Article: https://www.gracetechnologies.uk/blog/seo-geo-aeo-strategy
+- Services Index: https://www.gracetechnologies.uk/services
+- Blog Index: https://www.gracetechnologies.uk/blog
+- Contact: https://www.gracetechnologies.uk/contact

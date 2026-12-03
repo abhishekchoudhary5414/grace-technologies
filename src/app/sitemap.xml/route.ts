@@ -3,7 +3,7 @@ import { escapeXml, getSitemapIds } from '@/lib/seo/sitemap';
 
 export async function GET() {
   const baseUrl = SEO_CONFIG.siteUrl;
-  const lastMod = new Date('2026-11-09').toISOString();
+  const lastMod = new Date('2026-12-03').toISOString();
   const ids = getSitemapIds();
 
   const entries = ids

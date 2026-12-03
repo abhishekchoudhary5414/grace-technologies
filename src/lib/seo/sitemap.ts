@@ -15,20 +15,22 @@ export interface SitemapEntry {
 
 function getBaseRoutes(baseUrl: string): SitemapEntry[] {
   const staticRoutes: SitemapEntry[] = [
-    { url: `${baseUrl}`, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 1.0 },
-    { url: `${baseUrl}/about`, lastModified: '2026-11-01', changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/blog`, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/services`, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/services/website-development`, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/services/app-development`, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/services/software-development`, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/services/merchant-account-management`, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/services/ai-automation`, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/services/digital-marketing`, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/partnership`, lastModified: '2026-11-01', changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/projects`, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 0.85 },
-    { url: `${baseUrl}/client`, lastModified: '2026-11-01', changeFrequency: 'weekly', priority: 0.8 },
-    { url: `${baseUrl}/contact`, lastModified: '2026-11-01', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 1.0 },
+    { url: `${baseUrl}/about`, lastModified: '2026-12-03', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/blog`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/services`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/services/website-development`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/services/app-development`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/services/software-development`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/services/merchant-account-management`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/services/ai-automation`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/services/digital-marketing`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/partnership`, lastModified: '2026-12-03', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/projects`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/client`, lastModified: '2026-12-03', changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/contact`, lastModified: '2026-12-03', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/llms.txt`, lastModified: '2026-12-03', changeFrequency: 'monthly', priority: 0.4 },
+    { url: `${baseUrl}/llms-full.txt`, lastModified: '2026-12-03', changeFrequency: 'monthly', priority: 0.4 },
     { url: `${baseUrl}/privacy-policy`, lastModified: '2026-10-30', changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/terms-and-conditions`, lastModified: '2026-10-30', changeFrequency: 'yearly', priority: 0.3 },
   ];
@@ -100,7 +102,7 @@ export function getSitemapChunk(sitemapIndex: number): SitemapEntry[] {
 
     result.push({
       url: `${baseUrl}/services/${service.slug}/${cSlug}/${sSlug}/${coSlug}`,
-      lastModified: '2026-11-09',
+      lastModified: '2026-12-03',
       changeFrequency: 'weekly',
       priority: 0.75,
     });
