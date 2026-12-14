@@ -124,7 +124,7 @@ export default function Header() {
                 href="/services"
                 className={`${styles.navLink} ${pathname.startsWith('/services') ? styles.active : ''}`}
               >
-                Services
+                What We Do
                 <KeyboardArrowDownIcon
                   className={`${styles.dropdownChevron} ${servicesOpen ? styles.chevronOpen : ''}`}
                 />

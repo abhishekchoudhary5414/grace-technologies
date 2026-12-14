@@ -28,7 +28,7 @@ export default function Hero() {
             >
               <span className={styles.badgePulse} />
               <span className={styles.badgeText}>
-                GLOBAL TECHNOLOGY PARTNERSHIP
+                AI-ENABLED DIGITAL TRANSFORMATION & ENGINEERING
               </span>
             </motion.div>
 
@@ -38,8 +38,8 @@ export default function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.2 }}
             >
-              Technology and Digital Solutions for{' '}
-              <span className={styles.highlightText}>Growing Businesses</span>
+              Transforming Business Challenges Into Intelligent{' '}
+              <span className={styles.highlightText}>Digital Solutions</span>
             </motion.h1>
 
             <motion.p
@@ -48,7 +48,7 @@ export default function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.35 }}
             >
-              Grace Technologies provides technology and digital solutions for growing UK businesses through website development, merchant account management, AI automation and digital marketing. We are UK-based and partnered with Ank Square in India.
+              We help businesses modernize operations, build intelligent digital products, connect enterprise systems and accelerate growth through AI, software engineering, automation and technology integration.
             </motion.p>
             <motion.div
               className={styles.actions}
@@ -64,7 +64,7 @@ export default function Hero() {
                 size="lg"
                 onClick={() => openEnquiryModal()}
               >
-                Book a Free Consultation
+                Discuss Your Project
               </Button>
             </motion.div>
 
@@ -76,7 +76,7 @@ export default function Hero() {
               transition={{ duration: 1, delay: 0.7 }}
             >
               <div className={styles.metricItem}>
-                <span className={styles.metricNum}>UK & India</span>
+                <span className={styles.metricNum}>UK, US & India</span>
                 <span className={styles.metricLabel}>Strategic Bilateral Delivery</span>
               </div>
               <div className={styles.metricDivider} />
@@ -90,6 +90,8 @@ export default function Hero() {
                 <span className={styles.metricLabel}>Engineering & Governance</span>
               </div>
             </motion.div>
+
+            <div className={styles.tagline}><p>Technology built around your business. Solutions designed for what comes next.</p></div>
           </div>
 
           {/* RIGHT SIDE: Interactive 6-Platform Connected Technology Visual */}
