@@ -30,7 +30,7 @@ export default function CompanyIntro() {
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.7, delay: 0.1 }}
             >
-              About Grace Technologies
+              Building Technology Around Business Possibilities.
             </motion.h2>
 
             <motion.p
@@ -40,8 +40,9 @@ export default function CompanyIntro() {
               viewport={{ once: true, margin: '-50px' }}
               transition={{ duration: 0.7, delay: 0.2 }}
             >
-              Grace Technologies combines technology and business expertise to help UK companies move forward. We provide website development, merchant account management, AI automation and digital marketing in partnership with Ank Square in India.
-            </motion.p>
+              We believe technology creates its greatest value when it solves the right problems.
+
+              Grace Technologies is an AI-enabled digital transformation and engineering company helping businesses modernize operations, develop intelligent digital products, connect technology ecosystems and accelerate growth.            </motion.p>
 
             <motion.div
               className={styles.ctaWrap}
@@ -51,7 +52,7 @@ export default function CompanyIntro() {
               transition={{ duration: 0.6, delay: 0.3 }}
             >
               <Button href="/about" variant="secondary" size="md" icon>
-                About Us
+                Discover Grace Technologies
               </Button>
             </motion.div>
           </div>
@@ -69,13 +70,20 @@ export default function CompanyIntro() {
                 <span className={styles.dot} />
                 <span className={styles.dot} />
                 <span className={styles.dot} />
-                <span className={styles.systemTag}>SYSTEM ARCHITECTURE // GT-UK-IN</span>
+                <span className={styles.systemTag}>SYSTEM ARCHITECTURE // UK-USA-IN</span>
               </div>
 
               <div className={styles.cardContent}>
-                <p className={styles.cardHeading}>Technology That Delivers Real Results.</p>
+                <p className={styles.cardHeading}>Technology Should Move Your Business Forward.</p>
                 <p className={styles.cardText}>
-                  At Grace Technologies, we combine strategic business insight with technical excellence to deliver solutions that create lasting value. From software and mobile application development to AI automation and digital services, every project is strategically managed in the United Kingdom and executed by our dedicated technology delivery partner, Ank Square Private Limited, India. This approach enables us to deliver scalable, efficient, and high-quality solutions aligned with our clients' business objectives.                </p>
+                  At Grace Technologies, we believe technology delivers its greatest value when it solves meaningful business challenges.
+
+                  We work with organizations to identify opportunities, simplify complex processes and build technology solutions that support their business objectives.
+
+                  Combining AI integration, software engineering, enterprise systems integration and digital growth capabilities, we help businesses move beyond disconnected tools and traditional approaches towards more intelligent, connected and scalable operations.
+
+                  Our approach begins with understanding your business, not selling you a predefined technology solution.
+                </p>
                 <div className={styles.valuesList}>
                   <div className={styles.valueItem}>
                     <div className={styles.valueCheck}>✓</div>

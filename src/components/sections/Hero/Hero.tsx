@@ -76,7 +76,7 @@ export default function Hero() {
               transition={{ duration: 1, delay: 0.7 }}
             >
               <div className={styles.metricItem}>
-                <span className={styles.metricNum}>UK, US & India</span>
+                <span className={styles.metricNum}>UK-USA-IN</span>
                 <span className={styles.metricLabel}>Strategic Bilateral Delivery</span>
               </div>
               <div className={styles.metricDivider} />
