@@ -10,6 +10,7 @@ import ClientSection from '@/components/sections/ClientSection/ClientSection';
 import WhyChooseUs from '@/components/sections/WhyChooseUs/WhyChooseUs';
 import HowWeWork from '@/components/sections/HowWeWork/HowWeWork';
 import PartnershipSection from '@/components/sections/PartnershipSection/PartnershipSection';
+import WhoWeWorkWith from '@/components/sections/WhoWeWorkWith/WhoWeWorkWith';
 import Testimonials from '@/components/sections/Testimonials/Testimonials';
 import CTASection from '@/components/common/CTASection/CTASection';
 import HomeContactSection from '@/components/sections/HomeContactSection/HomeContactSection';
@@ -63,19 +64,20 @@ export default function HomePage() {
       {/* SECTION 7 – UK–INDIA PARTNERSHIP */}
       <PartnershipSection />
 
-
+      {/* SECTION 8 – WHO WE WORK WITH */}
+      <WhoWeWorkWith />
 
       {/* SECTION 9 – CLIENT TESTIMONIALS (INFINITE 3-CARD CAROUSEL) */}
       <Testimonials />
 
       {/* SECTION 10 – FINAL CTA */}
       <CTASection
-        title="Your Next Move Starts With a Conversation."
-        description="Let's discuss your ideas, challenges and opportunities. Together, we can build something meaningful."
-        primaryCtaText="Start a Conversation"
+        title="Have a Business Challenge? Let's Find the Right Technology Solution."
+        description="Whether you are planning a new digital product, looking to automate business operations, connecting existing systems or improving your digital performance, let's explore how the right technology approach can help."
+        primaryCtaText="Schedule a Consultation"
         primaryCtaHref="#contact-section"
-        secondaryCtaText="Explore Capabilities"
-        secondaryCtaHref="/services"
+        secondaryCtaText="Tell Us About Your Project"
+        secondaryCtaHref="/projects"
       />
 
       {/* SECTION 10 – CONTACT SECTION */}

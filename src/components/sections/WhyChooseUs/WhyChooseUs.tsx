@@ -16,38 +16,38 @@ const strengths = [
   {
     icon: BusinessCenterIcon,
     number: '01',
-    title: 'Business-Focused Solutions',
-    description: 'We prioritize commercial objectives, operational efficiency, and tangible ROI rather than technology for its own sake.',
+    title: 'Business-First Thinking',
+    description: 'We start by understanding the business problem and identifying the right technology approach.',
   },
   {
     icon: MemoryIcon,
     number: '02',
-    title: 'Modern Technology',
-    description: 'Built on Next.js, TypeScript, cloud microservices, and leading enterprise AI frameworks with zero technical debt.',
+    title: 'Connected Technology Capabilities',
+    description: 'AI, software engineering, automation, integration and digital growth capabilities come together under one technology partner.',
   },
   {
     icon: HubIcon,
     number: '03',
-    title: 'Scalable Systems',
-    description: 'Architectures engineered to expand smoothly from early adoption to high-load international transaction volumes.',
+    title: 'Solutions Built Around Your Needs',
+    description: 'We develop and implement solutions based on your business requirements, existing systems and future objectives.',
   },
   {
     icon: PsychologyIcon,
     number: '04',
-    title: 'Intelligent Automation',
-    description: 'Practical automation that orchestrates multi-system processes, removes repetitive manual toil, and elevates accuracy.',
+    title: 'Structured Delivery Approach',
+    description: 'We emphasize clear requirements, solution architecture, quality engineering and transparent project communication.',
   },
   {
     icon: ViewQuiltIcon,
     number: '05',
-    title: 'Integrated Digital Capabilities',
-    description: 'Unified cross-functional capability covering web engineering, payment operations, data automation, and digital reach.',
+    title: 'Responsible Innovation & Future Readiness',
+    description: 'We adopt emerging technologies thoughtfully, integrating AI and automation where they create meaningful business value and support future growth.',
   },
   {
     icon: PublicIcon,
     number: '06',
-    title: 'International Collaboration',
-    description: 'Bilateral excellence combining British corporate advisory and relationship management with Indian engineering prowess.',
+    title: 'Long-Term Technology Partnership',
+    description: 'Our focus extends beyond implementation towards application improvement, optimization and evolving business needs.',
   },
 ];
 
@@ -57,9 +57,9 @@ export default function WhyChooseUs() {
       <Container size="wide">
         <SectionHeading
           label="THE GRACE ADVANTAGE"
-          title="Why Choose Grace Technologies"
-          description="We bridge the gap between high-level business strategy and rigorous engineering execution."
-          align="left"
+          title="Why Grace Technologies?"
+          description="Choosing the right technology partner is about more than technical expertise. It is about finding a team that understands your business, communicates clearly and takes responsibility for delivering practical solutions."
+          align="center"
         />
 
         <div className={styles.editorialGrid}>

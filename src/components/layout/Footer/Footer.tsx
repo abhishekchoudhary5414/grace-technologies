@@ -14,6 +14,7 @@ import PhoneOutlinedIcon from '@mui/icons-material/PhoneOutlined';
 import BusinessOutlinedIcon from '@mui/icons-material/BusinessOutlined';
 import Container from '@/components/common/Container/Container';
 import officesData from '@/config/offices.json';
+import { SERVICES_DATA } from '@/config/site';
 import styles from './Footer.module.css';
 import Logo from '../../../../public/logo/logo.png';
 
@@ -84,36 +85,13 @@ export default function Footer() {
           <div className={styles.linksCol}>
             <p className={styles.colTitle}>Services</p>
             <ul className={styles.linkList}>
-              <li>
-                <Link href="/services/website-development" className={styles.footerLink}>
-                  Website Development
-                </Link>
-              </li>
-              <li>
-                <Link href="/services/app-development" className={styles.footerLink}>
-                  App Development
-                </Link>
-              </li>
-              <li>
-                <Link href="/services/software-development" className={styles.footerLink}>
-                  Software Development
-                </Link>
-              </li>
-              <li>
-                <Link href="/services/merchant-account-management" className={styles.footerLink}>
-                  Merchant Account Management
-                </Link>
-              </li>
-              <li>
-                <Link href="/services/ai-automation" className={styles.footerLink}>
-                  AI Automation
-                </Link>
-              </li>
-              <li>
-                <Link href="/services/digital-marketing" className={styles.footerLink}>
-                  Digital Marketing
-                </Link>
-              </li>
+              {SERVICES_DATA.map((service) => (
+                <li key={service.id}>
+                  <Link href={service.route} className={styles.footerLink}>
+                    {service.title}
+                  </Link>
+                </li>
+              ))}
               <li>
                 <Link href="/services" className={styles.footerLinkHighlight}>
                   All Capabilities →

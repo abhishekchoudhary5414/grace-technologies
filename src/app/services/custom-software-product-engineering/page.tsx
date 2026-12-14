@@ -14,7 +14,7 @@ import { SEO_CONFIG } from '@/lib/seo/config';
 import { SERVICES_DATA } from '@/config/site';
 import styles from '../service-page.module.css';
 
-const service = SERVICES_DATA[0]; // Website Development
+const service = SERVICES_DATA.find((s) => s.id === 'website-development') || SERVICES_DATA[0];
 
 export const metadata: Metadata = constructMetadata({
   title: 'Website Development Company UK',

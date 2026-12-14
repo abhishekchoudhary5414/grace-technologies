@@ -31,10 +31,10 @@ export default function Projects({ initialProjects = PROJECTS_DATA }: ProjectsPr
       <Container size="wide">
         {/* Editorial Section Header matching reference image */}
         <ProjectsHeader
-          label="OUR PROJECTS"
-          title="Ideas Into Real"
+          label="SELECTED WORK"
+          title="Turning Ideas Into Practical"
           highlightText="Digital Solutions"
-          description="Explore some of the solutions we have delivered across web development, payment systems, AI automation and digital marketing for businesses around the world."
+          description="Explore selected projects that demonstrate our experience across digital platforms, software engineering, integrations and technology implementation. We believe the value of a technology solution is measured by the problem it addresses and the outcome it enables."
           viewAllHref="/projects"
         />
 

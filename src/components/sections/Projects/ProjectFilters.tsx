@@ -6,10 +6,10 @@ import styles from './ProjectFilters.module.css';
 
 export const CATEGORIES = [
   'All Projects',
-  'Website Development',
+  'Software & Product Engineering',
   'Merchant Account Management',
-  'AI Automation',
-  'Digital Marketing',
+  'AI & Business Automation',
+  'Digital Growth & Experiences',
 ] as const;
 
 export type CategoryFilter = (typeof CATEGORIES)[number];

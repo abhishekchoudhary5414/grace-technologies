@@ -22,8 +22,8 @@ export default function ServicesOverview({
       <Container size="wide">
         <SectionHeading
           label="CORE CAPABILITIES"
-          title="Our Services"
-          description="Integrated technology and business solutions that simplify operations, strengthen digital presence, and drive sustainable business growth."
+          title="What We Do"
+          description="We bring together four complementary technology capabilities to help businesses build, automate, integrate and grow."
           align="center"
           headingLevel={headingLevel}
         />

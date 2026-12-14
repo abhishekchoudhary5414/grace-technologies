@@ -12,9 +12,9 @@ export default function HowWeWork() {
     <section className={styles.section}>
       <Container size="wide">
         <SectionHeading
-          label="OUR METHODOLOGY"
-          title="From First Conversation to Lasting Impact."
-          description="A disciplined, transparent delivery methodology structured for velocity, precision, and enduring commercial outcomes."
+          label="HOW WE THINK"
+          title="We Believe in Solution Mapping, Not Just Solution Selling."
+          description="Every business has different challenges, processes and priorities. That is why we do not begin with a predefined service or technology."
           align="center"
         />
 

@@ -7,52 +7,77 @@
 
 .grid {
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
+  grid-template-columns: 1.1fr 1fr;
   gap: clamp(3rem, 6vw, 6rem);
   align-items: center;
 }
 
+/* ---------- Left column ---------- */
 .leftCol {
   display: flex;
   flex-direction: column;
-}
-
-.labelWrap {
-  margin-bottom: 1.25rem;
+  align-items: flex-start;
 }
 
 .label {
   font-family: var(--font-heading);
-  font-size: 0.75rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
   color: var(--color-accent);
-  padding: 0.35rem 0.875rem;
+  padding: 0.35rem 0.95rem;
   background-color: var(--color-secondary);
   border: 1px solid var(--color-border-soft);
   border-radius: var(--radius-full);
-  display: inline-block;
+  margin-bottom: 1.25rem;
 }
 
 .heading {
   font-size: clamp(2.4rem, 4.5vw, 3.8rem);
   font-weight: 800;
-  line-height: 1.12;
+  line-height: 1.1;
   letter-spacing: -0.03em;
   color: var(--color-accent);
-  margin-bottom: 1.75rem;
-}
-
-.accentText {
-  color: var(--color-text-secondary);
+  margin-bottom: 1.5rem;
+  max-width: 14em;
 }
 
 .lead {
-  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
-  line-height: 1.65;
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+  line-height: 1.7;
   color: var(--color-text-secondary);
-  margin-bottom: 2.25rem;
+  margin-bottom: 2rem;
   max-width: 580px;
+}
+
+.capabilities {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 2rem;
+  max-width: 580px;
+}
+
+.capability {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.975rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.capabilityBar {
+  width: 18px;
+  height: 2px;
+  background-color: var(--color-text-dim);
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.capability:hover .capabilityBar {
+  width: 32px;
+  background-color: var(--color-accent);
 }
 
 .ctaWrap {
@@ -60,113 +85,265 @@
   align-items: center;
 }
 
-/* Right Column Card */
+/* ---------- Right column / card ---------- */
 .rightCol {
   position: relative;
 }
 
-.interactivePillarCard {
+.card {
+  --mx: 50%;
+  --my: 0%;
   position: relative;
   background-color: var(--color-secondary);
   border: 1px solid var(--color-border-soft);
   border-radius: var(--radius-lg);
-  padding: clamp(2rem, 3.5vw, 3rem);
+  padding: clamp(1.75rem, 3.2vw, 2.75rem);
   box-shadow: 0 25px 50px var(--color-overlay-medium);
   overflow: hidden;
+  isolation: isolate;
 }
 
-.cardHeaderStrip {
+/* Cursor-following spotlight */
+.spotlight {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  background: radial-gradient(380px circle at var(--mx) var(--my),
+      color-mix(in srgb, var(--color-accent) 11%, transparent),
+      transparent 65%);
+}
+
+.card:hover .spotlight {
+  opacity: 1;
+}
+
+.cardTop {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  margin-bottom: 2rem;
-  padding-bottom: 1rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-bottom: 1.1rem;
+  margin-bottom: 1.5rem;
   border-bottom: 1px solid var(--color-border-subtle);
 }
 
-.dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: var(--color-text-dim);
-}
-
-.systemTag {
-  margin-left: auto;
-  font-family: var(--font-heading);
-  font-size: 0.6875rem;
-  letter-spacing: 0.15em;
+.cardTopLabel {
+  font-size: 0.8125rem;
   color: var(--color-text-subtle);
 }
 
+.regions {
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.region {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-full);
+}
+
+.regionDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+}
+
 .cardHeading {
-  font-size: 1.35rem;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  line-height: 1.25;
   font-weight: 700;
   color: var(--color-accent);
-  margin-bottom: 1rem;
+  margin-bottom: 0.85rem;
 }
 
 .cardText {
   font-size: 0.9375rem;
   line-height: 1.65;
   color: var(--color-text-secondary);
-  margin-bottom: 2rem;
+  margin-bottom: 1.75rem;
 }
 
-.valuesList {
+/* ---------- Pillars (accordion) ---------- */
+.pillars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
+  gap: 0.6rem;
 }
 
-.valueItem {
-  display: flex;
-  gap: 1rem;
-  align-items: flex-start;
+.pillar {
+  position: relative;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md, 14px);
+  background-color: transparent;
+  overflow: hidden;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
-.valueCheck {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
+.pillar:hover {
+  border-color: var(--color-border-medium);
+}
+
+.pillarActive {
   background-color: var(--color-panel-dark);
-  border: 1px solid var(--color-border-medium);
+  border-color: var(--color-border-medium);
+}
+
+.pillarBtn {
+  width: 100%;
   display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: 0.75rem;
-  color: var(--color-accent);
-  flex-shrink: 0;
-  margin-top: 2px;
+  gap: 0.9rem;
+  padding: 0.95rem 1.1rem;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
 }
 
-.valTitle {
-  font-size: 0.9375rem;
+.pillarBtn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+  border-radius: inherit;
+}
+
+.pillarIcon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-medium);
+  color: var(--color-text-secondary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.pillarActive .pillarIcon {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  border-color: var(--color-accent);
+}
+
+.pillarTitle {
+  flex: 1;
+  font-size: 0.975rem;
   font-weight: 700;
   color: var(--color-accent);
-  margin-bottom: 0.2rem;
 }
 
-.valDesc {
-  font-size: 0.8125rem;
+.chevron {
+  flex-shrink: 0;
+  color: var(--color-text-subtle);
+  transition: transform 0.3s ease;
+}
+
+.pillarActive .chevron {
+  transform: rotate(180deg);
+}
+
+.panel {
+  overflow: hidden;
+}
+
+.panelInner {
+  padding: 0 1.1rem 1.15rem calc(1.1rem + 36px + 0.9rem);
+}
+
+.pillarDesc {
+  font-size: 0.875rem;
+  line-height: 1.6;
   color: var(--color-text-secondary);
-  line-height: 1.5;
+  margin-bottom: 0.85rem;
 }
 
-.cardMesh {
+.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+}
+
+.tag {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  padding: 0.2rem 0.65rem;
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-full);
+}
+
+/* Auto-advance progress line */
+.progress {
   position: absolute;
-  top: 0;
-  right: 0;
-  width: 200px;
-  height: 200px;
-  background: radial-gradient(circle, var(--color-glass-subtle) 0%, transparent 70%);
-  pointer-events: none;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 100%;
+  background-color: var(--color-accent);
+  transform-origin: left center;
+  transform: scaleX(0);
+  animation-name: fill;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
 }
 
-@media (max-width: 992px) {
-  .grid {
-    grid-template-columns: 1fr;
-    gap: 3.5rem;
+.card[data-paused='true'] .progress {
+  animation-play-state: paused;
+}
+
+@keyframes fill {
+  to {
+    transform: scaleX(1);
   }
 }
 
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .capabilities {
+    grid-template-columns: 1fr;
+  }
+
+  .panelInner {
+    padding-left: 1.1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .spotlight,
+  .chevron,
+  .capabilityBar,
+  .pillar,
+  .pillarIcon {
+    transition: none;
+  }
+}

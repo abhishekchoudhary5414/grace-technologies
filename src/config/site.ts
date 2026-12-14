@@ -1,48 +1,151 @@
 import { ServiceDetail, IndustryItem, StepItem } from '@/types';
 
 export const SERVICES_DATA: ServiceDetail[] = [
-{
-    id: 'website-development',
+  {
+    id: 'ai-automation',
     number: '01',
-    title: 'Website Development',
-    shortTitle: 'Web Development',
-    tagline: 'Digital Experiences. Built to Perform.',
-    headline: 'Digital Experiences Designed to Make an Impact.',
+    title: 'AI & Business Automation',
+    shortTitle: 'AI & Business Automation',
+    tagline: 'Intelligence That Works for Your Business.',
+    headline: 'AI & Business Automation',
     description:
-      'Our website development service creates modern, responsive websites and web applications designed to make an impact and deliver meaningful customer experiences.',
-    route: '/services/website-development',
+      'Transform repetitive tasks and complex workflows into intelligent, connected processes through practical AI implementation and business automation.',
+    route: '/services/ai-business-automation',
     capabilities: [
       {
-        title: 'Business Website Development',
-        description: 'Bespoke corporate websites engineered to convey prestige, authority, and industry leadership.',
+        title: 'AI Chatbots & Conversational Interfaces',
+        description: 'Build intelligent conversational experiences that answer queries, assist users and streamline customer interactions across digital channels.',
       },
       {
-        title: 'E-commerce Architecture',
-        description: 'High-converting, secure online commerce architectures built for frictionless transacting at scale.',
+        title: 'AI Voice Agents & Customer Interaction Automation',
+        description: 'Automate customer conversations, handle inquiries, manage routine interactions and streamline voice-based support through intelligent AI agents.',
       },
       {
-        title: 'Custom Web Applications',
-        description: 'Complex SaaS portals, dynamic web apps, and bespoke internal tools engineered with modern frameworks.',
+        title: 'Document Processing & Information Extraction',
+        description: 'Extract, classify and validate information from business documents to reduce manual effort and improve data accuracy.',
       },
       {
-        title: 'Responsive & Accessible Engineering',
-        description: 'Fluid responsiveness across all viewport sizes with strict adherence to modern accessibility standards.',
+        title: 'Business Process Automation',
+        description: 'Automate repetitive business operations and workflows to improve efficiency, reduce manual intervention and increase productivity.',
       },
       {
-        title: 'Modern CMS Integration',
-        description: 'Headless and modular CMS integrations empowering editorial agility without sacrificing technical performance.',
+        title: 'CRM & ERP Workflow Automation',
+        description: 'Automate CRM and ERP activities, synchronize business data and streamline workflows across departments and operational systems.',
       },
       {
-        title: 'Continuous Maintenance & Support',
-        description: 'Proactive code audits, vulnerability patching, dependencies updates, and SLA-backed uptime monitoring.',
+        title: 'AI Integration into Existing Business Applications',
+        description: 'Integrate AI capabilities into existing applications to enhance functionality, automate tasks and support smarter business decisions.',
       },
       {
-        title: 'Performance Engineering',
-        description: 'Sub-second load times, Core Web Vitals optimization, lightweight bundle sizes, and CDN delivery.',
+        title: 'CRM Integrations',
+        description: 'Connect CRM platforms with business applications to streamline sales pipelines, customer data, marketing activities and service operations.',
       },
       {
-        title: 'Technical SEO Foundations',
-        description: 'Structured metadata, semantic HTML5 hierarchies, clean URL routing, and sitemap automation.',
+        title: 'ERP Integrations',
+        description: 'Integrate ERP systems with business platforms to synchronize financial, inventory, procurement and operational data across departments.',
+      },
+    ],
+    benefits: [
+      {
+        title: 'Dramatic Cost Reduction',
+        description: 'Reclaim hundreds of hours monthly by offloading repetitive human workflows to high-precision automated systems.',
+      },
+      {
+        title: 'Zero Human Ingestion Error',
+        description: 'Achieve near-perfect accuracy across invoice intake, document verification, and cross-system data synchronisation.',
+      },
+      {
+        title: '24/7 Operational Agility',
+        description: 'Intelligent systems work unceasingly around the clock, fielding inquiries and processing data in real time.',
+      },
+      {
+        title: 'Accelerated Team Velocity',
+        description: 'Free up high-value personnel to focus on client strategy, creative problem solving, and revenue growth.',
+      },
+    ],
+    process: [
+      {
+        step: '01',
+        title: 'Process Mapping',
+        description: 'Identifying high-friction repetitive bottlenecks across your existing operational and administrative workflows.',
+      },
+      {
+        step: '02',
+        title: 'Architecture & Model Selection',
+        description: 'Designing safe data ingestion pipelines and selecting the optimal AI models with strict data privacy boundaries.',
+      },
+      {
+        step: '03',
+        title: 'Implementation & Testing',
+        description: 'Developing connectors, configuring validation logic, and simulating edge cases in sandbox environments.',
+      },
+      {
+        step: '04',
+        title: 'Deployment & Continuous Learning',
+        description: 'Deploying into live production, establishing human-in-the-loop oversight, and refining model accuracy over time.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Will our proprietary company data be used to train public AI models?',
+        answer: 'Never. We deploy enterprise-grade architectures with strict zero-data-retention agreements and isolated private embeddings ensuring your data remains 100% confidential.',
+      },
+      {
+        question: 'Do we need a massive dataset to get started?',
+        answer: 'Not at all. Practical AI automation frequently begins with standard operational documents (PDFs, spreadsheets, email templates) and existing software tools.',
+      },
+      {
+        question: 'Can you integrate AI into our existing legacy software?',
+        answer: 'Yes. Using modern APIs, webhooks, and secure integration middleware, we bridge modern AI reasoning with existing legacy ERPs and internal databases.',
+      },
+      {
+        question: 'How do you handle edge cases and mistakes?',
+        answer: 'We build "human-in-the-loop" thresholds. When confidence scores fall below pre-set parameters, tasks are gracefully routed to human staff with full context.',
+      },
+    ],
+  },
+  {
+    id: 'website-development',
+    number: '02',
+    title: 'Custom Software & Product Engineering',
+    shortTitle: 'Custom Software & Product Engineering',
+    tagline: 'Build Digital Products Around Your Business.',
+    headline: 'Custom Software & Product Engineering',
+    description:
+      'From new product development to enterprise applications, we engineer digital solutions designed around your requirements, workflows and long-term business objectives.',
+    route: '/services/custom-software-product-engineering',
+    capabilities: [
+      {
+        title: 'Custom Web, Android & iOS Application Development',
+        description: 'Develop tailored web and mobile applications that address business requirements and deliver intuitive digital experiences.',
+      },
+      {
+        title: 'SaaS Product Development',
+        description: 'Design and develop scalable SaaS products, from product architecture and development to deployment and ongoing enhancement.',
+      },
+      {
+        title: 'Enterprise Application Development',
+        description: 'Build business-critical applications that streamline complex operations, improve productivity and support organizational requirements.',
+      },
+      {
+        title: 'Business Process Applications',
+        description: 'Develop purpose-built applications that digitize business processes, reduce manual tasks and improve operational visibility.',
+      },
+      {
+        title: 'Legacy Application Modernization',
+        description: 'Modernize outdated applications to improve performance, usability, maintainability and compatibility with evolving technologies.',
+      },
+      {
+        title: 'Product Architecture & Development',
+        description: 'Design robust product architectures and engineering foundations that support functionality, scalability and future development.',
+      },
+      {
+        title: 'Application Enhancement & Optimization',
+        description: 'Enhance existing applications through feature development, performance optimization, usability improvements and technical refinements.',
+      },
+      {
+        title: 'Software Maintenance & Support',
+        description: 'Maintain business applications through updates, troubleshooting, issue resolution and ongoing technical support.',
       },
     ],
     benefits: [
@@ -106,46 +209,46 @@ export const SERVICES_DATA: ServiceDetail[] = [
   },
   {
     id: 'app-development',
-    number: '02',
-    title: 'App Development',
-    shortTitle: 'App Development',
-    tagline: 'Native & Cross-Platform Mobile Engineering.',
-    headline: 'High-Performance Mobile Applications Built for Scale.',
+    number: '03',
+    title: 'Enterprise Integration & Modernization',
+    shortTitle: 'Enterprise Integration & Modernization',
+    tagline: 'Connect Systems. Simplify Operations..',
+    headline: 'Enterprise Integration & Modernization',
     description:
-      'We design and develop high-calibre iOS, Android, and cross-platform mobile applications that combine fluid native user experiences, resilient cloud backends, and rigorous security.',
-    route: '/services/app-development',
+      'Bring your technology ecosystem together through seamless integrations, data connectivity and application modernization.',
+    route: '/services/enterprise-integration-modernization',
     capabilities: [
       {
-        title: 'Native iOS & Android Engineering',
-        description: 'Bespoke mobile applications crafted with Swift, Kotlin, and native platform APIs for uncompromised performance.',
+        title: 'CRM & ERP Integrations',
+        description: 'Connect CRM and ERP platforms to synchronize business data, streamline operations and improve cross-functional visibility.',
       },
       {
-        title: 'Cross-Platform Flutter & React Native',
-        description: 'Single-codebase mobile platforms delivering native look, smooth 60fps animations, and rapid deployment across app stores.',
+        title: 'Third-Party API Integrations',
+        description: 'Connect external platforms and services through APIs to extend application capabilities and enable seamless data exchange.',
       },
       {
-        title: 'Enterprise Mobile Solutions',
-        description: 'Secure enterprise field tools, client self-service portals, and workforce mobility apps integrated with corporate systems.',
+        title: 'Payment Gateway Integrations',
+        description: 'Integrate payment gateways to simplify online transactions, support multiple payment methods and improve checkout experiences.',
       },
       {
-        title: 'Mobile UI/UX Architecture',
-        description: 'Intuitive touch interactions, fluid gestures, and British aesthetic standards adhering to Apple HIG and Google Material Design.',
+        title: 'Cloud Application Integration',
+        description: 'Connect cloud-based applications and services to enable coordinated workflows, consistent data exchange and connected operations.',
       },
       {
-        title: 'Offline-First & Realtime Sync',
-        description: 'Resilient local caching, background data synchronization, and realtime WebSocket feeds ensuring uninterrupted productivity.',
+        title: 'Legacy System Modernization',
+        description: 'Upgrade outdated technology systems to improve compatibility, operational efficiency and readiness for evolving business needs.',
       },
       {
-        title: 'App Store Optimization & Deployment',
-        description: 'Full handling of Apple App Store and Google Play compliance, metadata optimization, certificate signing, and continuous releases.',
+        title: 'Data Migration & Synchronization',
+        description: 'Migrate and synchronize business data across platforms while maintaining data integrity, consistency and accessibility.',
       },
       {
-        title: 'API & Microservice Integration',
-        description: 'Seamless connectivity with payment gateways, enterprise CRMs, auth systems, and cloud databases with end-to-end encryption.',
+        title: 'Workflow Integration',
+        description: 'Connect applications, departments and business processes to eliminate disconnected workflows and streamline operational activities.',
       },
       {
-        title: 'Continuous Support & Lifecycle Management',
-        description: 'OS version upgrades, crash monitoring, regression test automation, performance tuning, and SLA-backed maintenance.',
+        title: 'Cloud Migration & Application Modernization',
+        description: 'Migrate applications to cloud environments and modernize architectures for improved flexibility, performance and scalability.',
       },
     ],
     benefits: [
@@ -208,111 +311,95 @@ export const SERVICES_DATA: ServiceDetail[] = [
     ],
   },
   {
-    id: 'software-development',
-    number: '03',
-    title: 'Software Development',
-    shortTitle: 'Software Development',
-    tagline: 'Bespoke Cloud Software & Enterprise Platforms.',
-    headline: 'Mission-Critical Enterprise Software Built for Scalability.',
+    id: 'digital-marketing',
+    number: '04',
+    title: 'Digital Growth & Marketing',
+    shortTitle: 'Digital Growth & Marketing',
+    tagline: 'Turn Digital Presence Into Business Growth.',
+    headline: 'Digital Growth & Marketing',
     description:
-      'We engineer bespoke cloud-native software systems, robust microservice architectures, and multi-tenant SaaS platforms tailored to streamline mission-critical business operations.',
-    route: '/services/software-development',
+      'Strengthen your digital visibility, improve customer engagement and make informed growth decisions through performance-focused digital strategies.',
+    route: '/services/digital-growth-marketing',
     capabilities: [
       {
-        title: 'Custom Enterprise Software',
-        description: 'Bespoke software platforms developed around your operational workflows, eliminating limitations of off-the-shelf software.',
+        title: 'Search Engine Optimization (SEO)',
+        description: 'Improve organic search visibility, attract relevant website traffic and strengthen your digital presence across search engines.',
       },
       {
-        title: 'SaaS Platform Architecture',
-        description: 'Scalable multi-tenant cloud architectures with granular role-based access control, automated billing, and tenant data isolation.',
+        title: 'Generative Engine Optimization (GEO)',
+        description: 'Optimize digital content for AI-powered search platforms to improve brand visibility across generative search experiences.',
       },
       {
-        title: 'API & Microservices Engineering',
-        description: 'Modular microservice ecosystems, resilient GraphQL/REST APIs, and event-driven data streaming pipelines.',
+        title: 'Performance Marketing',
+        description: 'Drive measurable growth through targeted digital campaigns, audience optimization and continuous advertising performance improvements.',
       },
       {
-        title: 'Legacy Modernization & Cloud Migration',
-        description: 'Refactoring monolithic legacy systems into cloud-native microservices hosted on AWS, GCP, or Azure with zero downtime.',
-      },
-      {
-        title: 'Database Architecture & Data Pipelines',
-        description: 'High-concurrency PostgreSQL, distributed databases, caching tiers, and optimized ETL pipelines for high throughput.',
-      },
-      {
-        title: 'DevOps & CI/CD Automation',
-        description: 'Containerized deployments with Docker, Kubernetes orchestration, infrastructure as code, and zero-downtime deployment pipelines.',
-      },
-      {
-        title: 'Enterprise Security & Compliance',
-        description: 'Adherence to GDPR, ISO 27001, SOC2 security frameworks, data encryption at rest and in transit, and continuous audits.',
-      },
-      {
-        title: 'Technical Consulting & System Architecture',
-        description: 'Senior architectural guidance, technical feasibility evaluations, code health reviews, and scalability roadmapping.',
+        title: 'Digital Analytics & Reporting',
+        description: 'Track digital performance, analyze audience behavior and generate actionable insights through structured analytics and reporting.',
       },
     ],
     benefits: [
       {
-        title: 'Operational Precision & Efficiency',
-        description: 'Eliminate manual bottlenecks with software engineered precisely to match your unique organizational processes.',
+        title: 'Predictable Pipeline Growth',
+        description: 'Transform organic search and precision paid channels into dependable sources of qualified inbound opportunities.',
       },
       {
-        title: 'Limitless Horizontal Scalability',
-        description: 'Cloud-native distributed systems engineered to handle explosive data and transaction growth without degradation.',
+        title: 'Elevated Industry Authority',
+        description: 'Be seen as the benchmark standard in your domain through authoritative content and premium brand placement.',
       },
       {
-        title: 'Total Intellectual Property Control',
-        description: 'Complete commercial sovereignty over your software assets with zero recurring per-seat vendor licensing fees.',
+        title: 'Transparent ROI Tracking',
+        description: 'Clear reporting dashboards stripped of vanity metrics, focused exclusively on customer acquisition cost and lifetime value.',
       },
       {
-        title: 'Enterprise Data Security',
-        description: 'Rigorous bank-grade encryption, audit trails, and strict compliance posture protecting sensitive corporate data.',
+        title: 'Multi-Channel Synergy',
+        description: 'Cohesive narrative messaging across search, paid media, and social channels amplifying brand trust at every touchpoint.',
       },
     ],
     process: [
       {
         step: '01',
-        title: 'Systems & Requirements Analysis',
-        description: 'Deconstructing complex operational workflows, data entities, integration points, and security constraints.',
+        title: 'Market & Competitor Audit',
+        description: 'Analyzing search intent, competitive positioning, audience demographics, and unexploited market opportunities.',
       },
       {
         step: '02',
-        title: 'System & Architecture Blueprint',
-        description: 'Designing distributed system schematics, database schemas, microservice contracts, and cloud infrastructure.',
+        title: 'Strategic Roadmap Creation',
+        description: 'Formulating content blueprints, SEO technical remediation plans, and targeted paid acquisition frameworks.',
       },
       {
         step: '03',
-        title: 'Iterative Sprint Development',
-        description: 'Continuous delivery sprints with clean typing, comprehensive automated testing, and bi-weekly milestone reviews.',
+        title: 'Execution & Distribution',
+        description: 'Deploying high-impact content, running targeted ad sets, and engineering technical site authority.',
       },
       {
         step: '04',
-        title: 'Deployment & SLA Governance',
-        description: 'Zero-downtime cloud provisioning, automated health monitoring, load testing, and ongoing SLA-backed support.',
+        title: 'Measurement & Optimisation',
+        description: 'Continuous analysis of attribution data, CRO iterations, and systematic scaling of winning channels.',
       },
     ],
     faqs: [
       {
-        question: 'What technologies and frameworks do you use for software development?',
-        answer: 'We leverage modern, battle-tested technologies including TypeScript, Node.js, Next.js, Python, Go, PostgreSQL, Redis, Docker, Kubernetes, and major cloud providers (AWS, Google Cloud, Azure).',
+        question: 'How quickly can we expect to see results from SEO?',
+        answer: 'While technical fixes and quick-win keyword targets often generate traction within 4 to 8 weeks, significant compound organic growth typically solidifies over a 3 to 6-month timeframe.',
       },
       {
-        question: 'Can you integrate with our existing third-party systems?',
-        answer: 'Yes. We specialize in complex enterprise integrations across ERPs (SAP, NetSuite), CRMs (Salesforce, HubSpot), payment gateways, and bespoke legacy internal databases via robust APIs.',
+        question: 'Do you manage ad spend directly?',
+        answer: 'Yes, we manage performance advertising campaigns across Google Ads, LinkedIn Ads, and Meta, ensuring continuous budget optimization and conversion tracking.',
       },
       {
-        question: 'How do you guarantee software quality and uptime?',
-        answer: 'We enforce automated unit, integration, and end-to-end test suites within CI/CD pipelines, containerized staging environments, redundant cloud failover architectures, and 24/7 telemetry monitoring.',
+        question: 'How do you measure marketing success?',
+        answer: 'We evaluate success based on qualified leads, cost-per-acquisition (CPA), conversion rates, and pipeline revenue contribution rather than vanity impressions.',
       },
       {
-        question: 'Do you provide ongoing support after deployment?',
-        answer: 'Yes. We provide comprehensive SLAs encompassing 24/7 infrastructure monitoring, security patch management, performance tuning, and dedicated feature roadmap evolution.',
+        question: 'Can you work alongside our internal marketing team?',
+        answer: 'Absolutely. We frequently collaborate with internal marketing directors, providing specialized technical SEO, CRO audits, and campaign scaling expertise.',
       },
     ],
   },
   {
     id: 'merchant-account-management',
-    number: '04',
+    number: '05',
     title: 'Merchant Account Management',
     shortTitle: 'Merchant Operations',
     tagline: 'Merchant Account Creation & Product Catalog Operations.',
@@ -396,204 +483,6 @@ export const SERVICES_DATA: ServiceDetail[] = [
         answer: 'Yes. We offer continuous merchant management retainers that cover new product launches, catalog revisions, transaction reconciliations, and ongoing provider liaison.',
       },
     ],
-  },
-  {
-    id: 'ai-automation',
-    number: '05',
-    title: 'AI Automation',
-    shortTitle: 'AI Automation',
-    tagline: 'Intelligence That Works for Your Business.',
-    headline: 'Turn Repetitive Work Into Intelligent Workflows.',
-    description:
-      'Our AI automation service turns repetitive work into intelligent workflows by connecting business processes with practical AI-powered solutions.',
-    route: '/services/ai-automation',
-    capabilities: [
-      {
-        title: 'Business Process Automation',
-        description: 'End-to-end orchestration of manual business operations into automated, reliable digital pipelines.',
-      },
-      {
-        title: 'AI Customer Support Engines',
-        description: 'Custom intelligent conversational agents trained securely on your proprietary enterprise knowledge base.',
-      },
-      {
-        title: 'Workflow Automation',
-        description: 'Seamless integration between CRM, ERP, email, and cloud tools to eliminate redundant data entry.',
-      },
-      {
-        title: 'Document & OCR Processing',
-        description: 'Automated extraction, classification, and validation of invoices, receipts, contracts, and legal documents.',
-      },
-      {
-        title: 'Data Pipelines & Automation',
-        description: 'Clean ingestion, transformation, and automated real-time reporting across heterogeneous enterprise data sources.',
-      },
-      {
-        title: 'Enterprise AI Integrations',
-        description: 'Secure API integrations with frontier language models, visual reasoning systems, and machine intelligence models.',
-      },
-      {
-        title: 'Custom AI Solutions',
-        description: 'Bespoke algorithmic tools specifically tailored to your industry, compliance bounds, and computational requirements.',
-      },
-    ],
-    benefits: [
-      {
-        title: 'Dramatic Cost Reduction',
-        description: 'Reclaim hundreds of hours monthly by offloading repetitive human workflows to high-precision automated systems.',
-      },
-      {
-        title: 'Zero Human Ingestion Error',
-        description: 'Achieve near-perfect accuracy across invoice intake, document verification, and cross-system data synchronisation.',
-      },
-      {
-        title: '24/7 Operational Agility',
-        description: 'Intelligent systems work unceasingly around the clock, fielding inquiries and processing data in real time.',
-      },
-      {
-        title: 'Accelerated Team Velocity',
-        description: 'Free up high-value personnel to focus on client strategy, creative problem solving, and revenue growth.',
-      },
-    ],
-    process: [
-      {
-        step: '01',
-        title: 'Process Mapping',
-        description: 'Identifying high-friction repetitive bottlenecks across your existing operational and administrative workflows.',
-      },
-      {
-        step: '02',
-        title: 'Architecture & Model Selection',
-        description: 'Designing safe data ingestion pipelines and selecting the optimal AI models with strict data privacy boundaries.',
-      },
-      {
-        step: '03',
-        title: 'Implementation & Testing',
-        description: 'Developing connectors, configuring validation logic, and simulating edge cases in sandbox environments.',
-      },
-      {
-        step: '04',
-        title: 'Deployment & Continuous Learning',
-        description: 'Deploying into live production, establishing human-in-the-loop oversight, and refining model accuracy over time.',
-      },
-    ],
-    faqs: [
-      {
-        question: 'Will our proprietary company data be used to train public AI models?',
-        answer: 'Never. We deploy enterprise-grade architectures with strict zero-data-retention agreements and isolated private embeddings ensuring your data remains 100% confidential.',
-      },
-      {
-        question: 'Do we need a massive dataset to get started?',
-        answer: 'Not at all. Practical AI automation frequently begins with standard operational documents (PDFs, spreadsheets, email templates) and existing software tools.',
-      },
-      {
-        question: 'Can you integrate AI into our existing legacy software?',
-        answer: 'Yes. Using modern APIs, webhooks, and secure integration middleware, we bridge modern AI reasoning with existing legacy ERPs and internal databases.',
-      },
-      {
-        question: 'How do you handle edge cases and mistakes?',
-        answer: 'We build "human-in-the-loop" thresholds. When confidence scores fall below pre-set parameters, tasks are gracefully routed to human staff with full context.',
-      },
-    ],
-  },
-  {
-    id: 'digital-marketing',
-    number: '06',
-    title: 'Digital Marketing',
-    shortTitle: 'Digital Marketing',
-    tagline: 'Visibility That Creates Opportunity.',
-    headline: 'Make Your Business Impossible to Ignore.',
-    description:
-      'Our digital marketing services help make your business impossible to ignore online by building visibility, reaching relevant audiences and generating measurable growth.',
-    route: '/services/digital-marketing',
-    capabilities: [
-      {
-        title: 'Search Engine Optimisation (SEO)',
-        description: 'Technical, on-page, and authority engineering to secure prominent rankings for commercially vital queries.',
-      },
-      {
-        title: 'Local SEO & Geo-Targeting',
-        description: 'Dominating localized searches across key UK and international business hubs with strategic citation architecture.',
-      },
-      {
-        title: 'Social Media Strategy',
-        description: 'Positioning your corporate leadership through bespoke, high-authority content across LinkedIn and key platforms.',
-      },
-      {
-        title: 'Content Marketing & Editorial',
-        description: 'In-depth whitepapers, case studies, and thought leadership articles that establish unmistakable industry authority.',
-      },
-      {
-        title: 'Paid Search & Social Advertising',
-        description: 'Precision-targeted PPC and paid social campaigns optimized for high return on ad spend (ROAS) and quality leads.',
-      },
-      {
-        title: 'Conversion Rate Optimisation (CRO)',
-        description: 'Data-driven multivariate testing, funnel analysis, and user journey optimization to maximize lead capture.',
-      },
-      {
-        title: 'Marketing Analytics & Attribution',
-        description: 'Clean end-to-end attribution reporting connecting marketing expenditure directly to closed enterprise revenue.',
-      },
-    ],
-    benefits: [
-      {
-        title: 'Predictable Pipeline Growth',
-        description: 'Transform organic search and precision paid channels into dependable sources of qualified inbound opportunities.',
-      },
-      {
-        title: 'Elevated Industry Authority',
-        description: 'Be seen as the benchmark standard in your domain through authoritative content and premium brand placement.',
-      },
-      {
-        title: 'Transparent ROI Tracking',
-        description: 'Clear reporting dashboards stripped of vanity metrics, focused exclusively on customer acquisition cost and lifetime value.',
-      },
-      {
-        title: 'Multi-Channel Synergy',
-        description: 'Cohesive narrative messaging across search, paid media, and social channels amplifying brand trust at every touchpoint.',
-      },
-    ],
-    process: [
-      {
-        step: '01',
-        title: 'Market & Competitor Audit',
-        description: 'Analyzing search intent, competitive positioning, audience demographics, and unexploited market opportunities.',
-      },
-      {
-        step: '02',
-        title: 'Strategic Roadmap Creation',
-        description: 'Formulating content blueprints, SEO technical remediation plans, and targeted paid acquisition frameworks.',
-      },
-      {
-        step: '03',
-        title: 'Execution & Distribution',
-        description: 'Deploying high-impact content, running targeted ad sets, and engineering technical site authority.',
-      },
-      {
-        step: '04',
-        title: 'Measurement & Optimisation',
-        description: 'Continuous analysis of attribution data, CRO iterations, and systematic scaling of winning channels.',
-      },
-    ],
-    faqs: [
-      {
-        question: 'How quickly can we expect to see results from SEO?',
-        answer: 'While technical fixes and quick-win keyword targets often generate traction within 4 to 8 weeks, significant compound organic growth typically solidifies over a 3 to 6-month timeframe.',
-      },
-      {
-        question: 'Do you manage ad spend directly?',
-        answer: 'Yes, we manage performance advertising campaigns across Google Ads, LinkedIn Ads, and Meta, ensuring continuous budget optimization and conversion tracking.',
-      },
-      {
-        question: 'How do you measure marketing success?',
-        answer: 'We evaluate success based on qualified leads, cost-per-acquisition (CPA), conversion rates, and pipeline revenue contribution rather than vanity impressions.',
-      },
-      {
-        question: 'Can you work alongside our internal marketing team?',
-        answer: 'Absolutely. We frequently collaborate with internal marketing directors, providing specialized technical SEO, CRO audits, and campaign scaling expertise.',
-      },
-    ],
   }
 ];
 
@@ -633,22 +522,23 @@ export const INDUSTRIES_DATA: IndustryItem[] = [
 export const HOW_WE_WORK_STEPS: StepItem[] = [
   {
     number: '01',
-    title: 'Discover',
-    description: 'We immerse ourselves into your commercial model, operational friction points, and overarching growth ambitions.',
+    title: 'Understand',
+    description: 'We learn about your business, objectives, existing systems and operational challenges.',
   },
   {
     number: '02',
-    title: 'Strategise',
-    description: 'We architect the precise technical blueprint, choosing the most effective frameworks, integrations, and milestones.',
+    title: 'Analyze & Map the Solution',
+    description: 'We identify gaps, opportunities and areas where technology can create meaningful improvements. We define the right approach, technology architecture, scope and implementation roadmap.',
   },
   {
     number: '03',
-    title: 'Deliver',
-    description: 'Our UK and Indian engineering teams build, test, and implement production-grade solutions with rigorous quality assurance.',
+    title: 'Build & Integrate',
+    description: 'We develop, implement and connect solutions aligned with your requirements.',
   },
   {
     number: '04',
-    title: 'Evolve',
-    description: 'We provide ongoing technical support, continuous performance monitoring, and iterative enhancements as you scale.',
+    title: 'Optimize & Evolve',
+    description: 'We support continuous improvement, application enhancement and evolving business needs.',
   },
+
 ];

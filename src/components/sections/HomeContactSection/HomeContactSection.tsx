@@ -36,7 +36,7 @@ export default function HomeContactSection() {
                 </div>
                 <div>
                   <p className={styles.benefitTitle}>Direct Senior Leadership Access</p>
-                  <p className={styles.benefitDesc}>Consult directly with strategic advisors based in the UK.</p>
+                  <p className={styles.benefitDesc}>Consult directly with strategic advisors based on UK, USA & IN</p>
                 </div>
               </div>
 
@@ -46,7 +46,7 @@ export default function HomeContactSection() {
                 </div>
                 <div>
                   <p className={styles.benefitTitle}>Confidentiality & Rigour</p>
-                  <p className={styles.benefitDesc}>Commercial NDA protection and strict adherence to UK GDPR standards.</p>
+                  <p className={styles.benefitDesc}>Commercial NDA protection and strict adherence to UK, USA & IN security protocols.</p>
                 </div>
               </div>
 

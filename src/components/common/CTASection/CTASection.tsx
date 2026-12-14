@@ -18,8 +18,8 @@ interface CTASectionProps {
 }
 
 export default function CTASection({
-  title = 'Your Next Move Starts With a Conversation.',
-  description = "Let's discuss your ideas, challenges and opportunities. Together, we can build something meaningful.",
+  title = `Have a Business Challenge? Let's Find the Right Technology Solution.`,
+  description = "Whether you are planning a new digital product, looking to automate business operations, connecting existing systems or improving your digital performance, let's explore how the right technology approach can help. Start with a conversation. We will focus on understanding your requirements and mapping a practical solution around your business objectives.",
   primaryCtaText = 'Start a Conversation',
   primaryCtaHref = '/contact',
   onPrimaryCtaClick,

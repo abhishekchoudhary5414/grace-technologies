@@ -31,12 +31,13 @@ export default function TechMarquee() {
           <div className={styles.badgeWrap}>
             <span className={styles.badge}>
               <span className={styles.badgeDot} />
-              ENTERPRISE TECH STACK & ARCHITECTURE
+              OUR ENGINEERING FOUNDATION
             </span>
           </div>
-          <h2 className={styles.title}>Powering Next-Generation Digital Experiences.</h2>
+          <h2 className={styles.title}>The Right Technology. Applied With Purpose.</h2>
           <p className={styles.subtitle}>
-            Engineered with modern, battle-tested technologies for sub-second speeds, robust security, and seamless horizontal scale.
+            Every business challenge requires a different technology approach.
+            We work across modern software engineering, cloud technologies, AI platforms, integration frameworks and automation tools to design solutions around specific requirements.
           </p>
         </div>
       </Container>

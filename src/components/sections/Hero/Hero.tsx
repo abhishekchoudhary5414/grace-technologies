@@ -81,8 +81,8 @@ export default function Hero() {
               </div>
               <div className={styles.metricDivider} />
               <div className={styles.metricItem}>
-                <span className={styles.metricNum}>6 Pillars</span>
-                <span className={styles.metricLabel}>Web, App, Software, Merchant, AI & Growth</span>
+                <span className={styles.metricNum}>5 Pillars</span>
+                <span className={styles.metricLabel}>AI, Software, Eng., Integration & Growth</span>
               </div>
               <div className={styles.metricDivider} />
               <div className={styles.metricItem}>
