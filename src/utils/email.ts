@@ -55,9 +55,7 @@ export function trackAndOpenEmail(href: string, serviceTitle?: string) {
     // Analytics failure must NEVER block opening Email
   }
 
-  // 3. Open Email link after beacon is queued
-  setTimeout(() => {
-    window.location.href = href;
-  }, 50);
+  // 3. Open Email link smoothly (matching WhatsApp behavior)
+  window.open(href, '_blank', 'noopener,noreferrer');
 }
 

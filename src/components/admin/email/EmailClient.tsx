@@ -3,7 +3,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import styles from './EmailClient.module.css';
 import { StatCard } from '@/components/admin/common/StatCard/StatCard';
-import { WhatsAppCharts as EmailCharts } from '../whatsapp/WhatsAppCharts';
+import { EmailCharts } from './EmailCharts';
 
 // MUI Icons
 import EmailIcon from '@mui/icons-material/Email';
