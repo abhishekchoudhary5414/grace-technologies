@@ -1,20 +1,21 @@
 import React from 'react';
 import type { Metadata } from 'next';
+import dynamic from 'next/dynamic';
 import Hero from '@/components/sections/Hero/Hero';
-import CompanyIntro from '@/components/sections/CompanyIntro/CompanyIntro';
-import ServicesOverview from '@/components/sections/ServicesOverview/ServicesOverview';
-import TechMarquee from '@/components/sections/TechMarquee/TechMarquee';
 
-import Projects from '@/components/sections/Projects/Projects';
-import ClientSection from '@/components/sections/ClientSection/ClientSection';
-import WhyChooseUs from '@/components/sections/WhyChooseUs/WhyChooseUs';
-import HowWeWork from '@/components/sections/HowWeWork/HowWeWork';
-import PartnershipSection from '@/components/sections/PartnershipSection/PartnershipSection';
-import WhoWeWorkWith from '@/components/sections/WhoWeWorkWith/WhoWeWorkWith';
-import Testimonials from '@/components/sections/Testimonials/Testimonials';
-import CTASection from '@/components/common/CTASection/CTASection';
-import HomeContactSection from '@/components/sections/HomeContactSection/HomeContactSection';
-import GlobalOffices from '@/components/sections/GlobalOffices/GlobalOffices';
+const CompanyIntro = dynamic(() => import('@/components/sections/CompanyIntro/CompanyIntro'));
+const ServicesOverview = dynamic(() => import('@/components/sections/ServicesOverview/ServicesOverview'));
+const TechMarquee = dynamic(() => import('@/components/sections/TechMarquee/TechMarquee'));
+const Projects = dynamic(() => import('@/components/sections/Projects/Projects'));
+const ClientSection = dynamic(() => import('@/components/sections/ClientSection/ClientSection'));
+const WhyChooseUs = dynamic(() => import('@/components/sections/WhyChooseUs/WhyChooseUs'));
+const HowWeWork = dynamic(() => import('@/components/sections/HowWeWork/HowWeWork'));
+const PartnershipSection = dynamic(() => import('@/components/sections/PartnershipSection/PartnershipSection'));
+const WhoWeWorkWith = dynamic(() => import('@/components/sections/WhoWeWorkWith/WhoWeWorkWith'));
+const Testimonials = dynamic(() => import('@/components/sections/Testimonials/Testimonials'));
+const CTASection = dynamic(() => import('@/components/common/CTASection/CTASection'));
+const HomeContactSection = dynamic(() => import('@/components/sections/HomeContactSection/HomeContactSection'));
+const GlobalOffices = dynamic(() => import('@/components/sections/GlobalOffices/GlobalOffices'));
 
 import { constructMetadata } from '@/lib/seo/metadata';
 

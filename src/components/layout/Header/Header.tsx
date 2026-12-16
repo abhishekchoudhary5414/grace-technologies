@@ -91,7 +91,12 @@ export default function Header() {
           {/* Logo / Wordmark */}
           <Link href="/" className={styles.logoLink}>
             <div className={styles.logoMark}>
-              <Image src={Logo} alt="Grace Technologies Logo" />
+              <Image
+                src={Logo}
+                alt="Grace Technologies Logo"
+                sizes="(max-width: 768px) 64px, 80px"
+                priority
+              />
             </div>
             <div className={styles.brandText}>
               <span className={styles.brandTitle}>GRACE</span>

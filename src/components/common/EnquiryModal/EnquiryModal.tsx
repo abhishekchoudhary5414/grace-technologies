@@ -239,6 +239,7 @@ export default function EnquiryModal() {
             transition={{ type: 'spring', damping: 25, stiffness: 300 }}
             role="dialog"
             aria-modal="true"
+            aria-label="Project Enquiry Dialog"
           >
             {/* Close Button */}
             <button

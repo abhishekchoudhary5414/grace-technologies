@@ -1,7 +1,22 @@
 import React, { Suspense } from 'react';
 import type { Metadata } from 'next';
+import { Inter, Manrope } from 'next/font/google';
 import Script from 'next/script';
 import './globals.css';
+
+const inter = Inter({
+  subsets: ['latin'],
+  weight: ['300', '400', '500', '600', '700'],
+  display: 'swap',
+  variable: '--font-inter',
+});
+
+const manrope = Manrope({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  display: 'swap',
+  variable: '--font-manrope',
+});
 import ConditionalShell from '@/components/layout/ConditionalShell/ConditionalShell';
 import JsonLd from '@/components/seo/JsonLd';
 import { SEO_CONFIG } from '@/lib/seo/config';
@@ -71,14 +86,8 @@ export default function RootLayout({
   const webSiteSchema = getWebSiteSchema();
 
   return (
-    <html lang="en">
+    <html lang="en" className={`${inter.variable} ${manrope.variable}`}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-          rel="stylesheet"
-        />
         {/* Google Tag Manager / Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtm.js?id=GTM-PJDG73P2"
