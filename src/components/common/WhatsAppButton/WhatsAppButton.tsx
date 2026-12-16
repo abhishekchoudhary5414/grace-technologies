@@ -3,7 +3,10 @@
 import React from 'react';
 import { usePathname } from 'next/navigation';
 import WhatsAppIcon from '@mui/icons-material/WhatsApp';
+import EmailOutlinedIcon from '@mui/icons-material/EmailOutlined';
 import { trackAndOpenWhatsApp } from '@/utils/whatsapp';
+import { trackAndOpenEmail } from '@/utils/email';
+import { SEO_CONFIG } from '@/lib/seo/config';
 
 export default function WhatsAppButton() {
   const pathname = usePathname();
@@ -31,15 +34,32 @@ export default function WhatsAppButton() {
     trackAndOpenWhatsApp(whatsappUrl);
   };
 
+  const handleEmailClick = (e: React.MouseEvent) => {
+    e.preventDefault();
+    const subject = 'Enquiry for Grace Technologies';
+    const mailtoUrl = `mailto:${SEO_CONFIG.contact.uk.email}?subject=${encodeURIComponent(subject)}`;
+    trackAndOpenEmail(mailtoUrl);
+  };
+
   return (
-    <button
-      type="button"
-      onClick={handleClick}
-      className="whatsappFloat"
-      aria-label="Chat with Grace Technologies on WhatsApp"
-    >
-      <WhatsAppIcon fontSize="large" />
-    </button>
+    <>
+      <button
+        type="button"
+        onClick={handleEmailClick}
+        className="emailFloat"
+        aria-label="Email Grace Technologies"
+      >
+        <EmailOutlinedIcon />
+      </button>
+      <button
+        type="button"
+        onClick={handleClick}
+        className="whatsappFloat"
+        aria-label="Chat with Grace Technologies on WhatsApp"
+      >
+        <WhatsAppIcon fontSize="large" />
+      </button>
+    </>
   );
 }
 

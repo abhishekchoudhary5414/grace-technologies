@@ -1,11 +1,16 @@
 'use client';
 
 import React from 'react';
+import dynamic from 'next/dynamic';
 import { usePathname } from 'next/navigation';
 import Header from '@/components/layout/Header/Header';
 import Footer from '@/components/layout/Footer/Footer';
-import EnquiryModal from '@/components/common/EnquiryModal/EnquiryModal';
 import WhatsAppButton from '@/components/common/WhatsAppButton/WhatsAppButton';
+
+const EnquiryModal = dynamic(
+  () => import('@/components/common/EnquiryModal/EnquiryModal'),
+  { ssr: false },
+);
 
 export default function ConditionalShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();

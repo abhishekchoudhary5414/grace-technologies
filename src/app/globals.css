@@ -199,6 +199,34 @@ svg {
   border-radius: 4px;
 }
 
+.emailFloat {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 5.75rem;
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-accent);
+  color: var(--color-primary);
+  box-shadow: 0 12px 32px rgba(56, 189, 248, 0.35);
+  z-index: 1200;
+  border: none;
+  cursor: pointer;
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.emailFloat:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 16px 36px rgba(56, 189, 248, 0.55);
+}
+
+.emailFloat svg {
+  font-size: 1.75rem;
+}
+
 .whatsappFloat {
   position: fixed;
   right: 1.25rem;

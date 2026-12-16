@@ -8,6 +8,7 @@ import DashboardOutlinedIcon from '@mui/icons-material/DashboardOutlined';
 import MarkEmailReadOutlinedIcon from '@mui/icons-material/MarkEmailReadOutlined';
 import ContactMailOutlinedIcon from '@mui/icons-material/ContactMailOutlined';
 import WhatsAppIcon from '@mui/icons-material/WhatsApp';
+import EmailOutlinedIcon from '@mui/icons-material/EmailOutlined';
 import LogoutOutlinedIcon from '@mui/icons-material/LogoutOutlined';
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
@@ -26,10 +27,15 @@ const navItems = [
     href: '/admin/dashboard',
     icon: <DashboardOutlinedIcon fontSize="small" />,
   },
-    {
+  {
     label: 'WhatsApp Dashboard',
     href: '/admin/whatsapp',
     icon: <WhatsAppIcon fontSize="small" />,
+  },
+  {
+    label: 'Email Clicks',
+    href: '/admin/email',
+    icon: <EmailOutlinedIcon fontSize="small" />,
   },
   {
     label: 'Enquiry Dashboard',
