@@ -11,8 +11,8 @@ export const SEO_CONFIG = {
   defaultTitle: 'Grace Technologies | Digital & Technology Solutions',
   titleTemplate: '%s | Grace Technologies',
   defaultDescription:
-    'A UK-led technology partner offering website development, merchant account management, AI automation & digital marketing solutions for growing businesses.',
-  defaultOgImage: 'https://www.gracetechnologies.uk/logo/logo.png',
+    'UK-led Grace Technologies delivers AI automation, custom software, merchant solutions, and digital growth for businesses.',
+  defaultOgImage: 'https://www.gracetechnologies.uk/opengraph-image',
   locale: 'en_GB',
   inLocale: 'en_IN',
   language: 'en',

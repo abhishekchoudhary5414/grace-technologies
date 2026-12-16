@@ -21,7 +21,7 @@ import { constructMetadata } from '@/lib/seo/metadata';
 export const metadata: Metadata = constructMetadata({
   title: 'Digital & Technology Solutions UK',
   description:
-    'UK-based Grace Technologies partners with Ank Square for website development, merchant account management, AI automation and digital marketing.',
+    'UK-led Grace Technologies delivers AI automation, custom software, merchant solutions, and digital growth for businesses.',
   canonicalPath: '/',
   keywords: [
     'Technology company UK',
