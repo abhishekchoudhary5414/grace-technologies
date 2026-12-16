@@ -2,7 +2,6 @@ import React from 'react';
 import type { Metadata } from 'next';
 import Container from '@/components/common/Container/Container';
 import SectionHeading from '@/components/common/SectionHeading/SectionHeading';
-import Button from '@/components/common/Button/Button';
 import CTASection from '@/components/common/CTASection/CTASection';
 import AboutHeroVisual from '@/components/sections/AboutHeroVisual/AboutHeroVisual';
 import Breadcrumb from '@/components/common/Breadcrumb/Breadcrumb';
@@ -15,7 +14,7 @@ import styles from './about.module.css';
 export const metadata: Metadata = constructMetadata({
   title: 'About Grace Technologies | Our Expertise & Approach',
   description:
-    'About Grace Technologies: our UK team works with Ank Square in India on websites, merchant accounts, AI automation and digital marketing for business growth.',
+    'Learn how Grace Technologies connects business understanding with AI, automation, software engineering, integration and digital growth.',
   canonicalPath: '/about',
   keywords: [
     'UK technology company',
@@ -41,22 +40,22 @@ export default function AboutPage() {
         backLabel="Back to Home"
       />
 
-      {/* Editorial Hero with 2-Column Visual Layout */}
       <section className={styles.heroSection}>
         <Container size="wide">
           <div className={styles.heroGrid}>
-            {/* Left Content */}
             <div className={styles.heroContent}>
-              <span className={styles.badge}>ABOUT GRACE TECHNOLOGIES</span>
+              <span className={styles.badge}>Building Technology Around Business Possibilities</span>
               <h1 className={styles.heroTitle}>
-                Combining British Corporate Elegance With Global Technology Prowess.
+                We believe technology creates its greatest value when it solves the right problems.
               </h1>
               <p className={styles.heroSubtitle}>
-                Grace Technologies combines British corporate elegance with global technology prowess, partnering with Ank Square in India to deliver website development, merchant account management, AI automation and digital marketing.
+                Grace Technologies is an AI-enabled digital transformation and engineering company helping businesses modernize operations, develop intelligent digital products, connect technology ecosystems and accelerate growth.
+              </p>
+              <p className={styles.heroSubtitle}>
+                We bring together business understanding, software engineering, automation, artificial intelligence and technology integration to turn complex business challenges into practical digital solutions.
               </p>
             </div>
 
-            {/* Right Hero Visual */}
             <div className={styles.heroVisualWrap}>
               <AboutHeroVisual />
             </div>
@@ -64,114 +63,184 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      {/* Our Story */}
       <section className={styles.storySection}>
         <Container size="wide">
           <div className={styles.storyGrid}>
             <div className={styles.storyLeft}>
-              <span className={styles.subBadge}>OUR STORY</span>
-              <h2 className={styles.storyHeading}>Born to Bridge Vision and Execution.</h2>
+              <span className={styles.subBadge}>Who We Are</span>
+              <h2 className={styles.storyHeading}>A Technology Partner Focused on What Matters to Your Business.</h2>
             </div>
             <div className={styles.storyRight}>
               <p className={styles.storyText}>
-                Modern businesses frequently face a persistent dilemma: traditional corporate consultancies often lack deep hands-on technical execution, while pure engineering shops frequently lack business acumen and executive empathy.
+                Businesses do not need more technology for the sake of technology. They need solutions that make operations smarter, systems more connected, processes more efficient and growth more sustainable.
+                That is where Grace Technologies comes in.
+                We combine multidisciplinary capabilities across AI and business automation, custom software engineering, enterprise integration and digital growth. This enables us to approach business challenges from multiple perspectives and build solutions aligned with each organization&apos;s objectives.
               </p>
               <p className={styles.storyText}>
-                Grace Technologies was founded in the United Kingdom to resolve this divide. By coupling our British commercial leadership with the technical depth and engineering velocity of Ank Square Private Limited in India, we deliver an integrated partnership model that gives our clients both strategic governance and deep development capability.
+                Whether it involves automating an existing process, developing a new digital product, modernizing legacy applications or connecting disconnected systems, our focus remains the same: making technology work meaningfully for your business.
               </p>
             </div>
           </div>
         </Container>
       </section>
 
-      {/* Mission & Vision */}
       <section className={styles.mvSection}>
         <Container size="wide">
           <div className={styles.mvGrid}>
             <div className={styles.mvCard}>
-              <span className={styles.mvTag}>OUR MISSION</span>
-              <h3 className={styles.mvTitle}>Empowering Commercial Ambition Through Intelligent Systems.</h3>
+              <span className={styles.mvTag}>OUR VISION</span>
+              <h3 className={styles.mvTitle}>Intelligent, Connected and Adaptable.</h3>
               <p className={styles.mvDesc}>
-                To engineer bespoke, reliable, and scalable digital solutions that streamline operations, elevate brand authority, and unlock compounding commercial opportunities for the enterprises we serve.
+                To help shape a future where businesses use intelligent, connected and adaptable technology to operate better, innovate faster and grow with confidence.
               </p>
             </div>
 
             <div className={styles.mvCard}>
-              <span className={styles.mvTag}>OUR VISION</span>
-              <h3 className={styles.mvTitle}>The Benchmark for Cross-Border Technology Collaboration.</h3>
+              <span className={styles.mvTag}>OUR MISSION</span>
+              <h3 className={styles.mvTitle}>Bridging Challenges With Possibilities.</h3>
               <p className={styles.mvDesc}>
-                To set the global standard for international corporate technology delivery, demonstrating how bilateral strategic partnerships between the UK and India can create unparalleled client value.
+                To bridge the gap between business challenges and technology possibilities by delivering practical, intelligent and scalable digital solutions that create lasting business value.
               </p>
             </div>
           </div>
         </Container>
       </section>
 
-      {/* Core Values */}
-      <section className={styles.valuesSection}>
+      <section className={styles.capabilitiesSection}>
         <Container size="wide">
           <SectionHeading
-            label="GUIDING PRINCIPLES"
-            title="Our Core Values."
-            description="The uncompromising principles that dictate every architectural decision, client communication, and delivery milestone."
+            label="WHAT WE DO"
+            title="Connecting Business Needs With Technology Capabilities."
+            description="Our capabilities are organized around four core areas."
             align="left"
           />
 
-          <div className={styles.valuesGrid}>
-            <div className={styles.valueCard}>
-              <span className={styles.valueNum}>01</span>
-              <h3 className={styles.valHeader}>Integrity & Candour</h3>
-              <p className={styles.valP}>We speak plainly about technical feasibility, timelines, and commercial realities. We never over-promise or sell unnecessary complexity.</p>
-            </div>
+          <div className={styles.capabilitiesGrid}>
+            <article className={styles.capabilityCard}>
+              <span className={styles.capabilityNum}>01</span>
+              <h3 className={styles.capabilityTitle}>AI &amp; Business Automation</h3>
+              <p className={styles.capabilityText}>
+                We help businesses simplify operations and improve productivity through AI-powered interactions, intelligent document processing, workflow automation and controlled AI-driven processes.
+              </p>
+            </article>
 
-            <div className={styles.valueCard}>
-              <span className={styles.valueNum}>02</span>
-              <h3 className={styles.valHeader}>Engineering Rigour</h3>
-              <p className={styles.valP}>Every line of code, database schema, and automated pipeline is built to strict architectural standards, ensuring durability and future-proofing.</p>
-            </div>
+            <article className={styles.capabilityCard}>
+              <span className={styles.capabilityNum}>02</span>
+              <h3 className={styles.capabilityTitle}>Custom Software &amp; Product Engineering</h3>
+              <p className={styles.capabilityText}>
+                We design, develop and enhance digital products and business applications that support evolving operational needs, customer experiences and product ambitions.
+              </p>
+            </article>
 
-            <div className={styles.valueCard}>
-              <span className={styles.valueNum}>03</span>
-              <h3 className={styles.valHeader}>Business-First Thinking</h3>
-              <p className={styles.valP}>Technology is a vehicle for commercial value. We measure our achievements by revenue created, hours automated, and business friction removed.</p>
-            </div>
+            <article className={styles.capabilityCard}>
+              <span className={styles.capabilityNum}>03</span>
+              <h3 className={styles.capabilityTitle}>Enterprise Integration &amp; Modernization</h3>
+              <p className={styles.capabilityText}>
+                We connect business systems, streamline information flows and modernize technology environments to help organizations build more connected and efficient operations.
+              </p>
+            </article>
 
-            <div className={styles.valueCard}>
-              <span className={styles.valueNum}>04</span>
-              <h3 className={styles.valHeader}>Global Collaboration</h3>
-              <p className={styles.valP}>We champion bilateral synergy, combining British strategic planning with India&apos;s world-renowned technological talent and execution speed.</p>
+            <article className={styles.capabilityCard}>
+              <span className={styles.capabilityNum}>04</span>
+              <h3 className={styles.capabilityTitle}>Digital Growth &amp; Marketing</h3>
+              <p className={styles.capabilityText}>
+                We help businesses strengthen their digital presence, improve discoverability across search and generative AI platforms, and optimize digital channels for sustainable growth.
+              </p>
+            </article>
+          </div>
+        </Container>
+      </section>
+
+      <section className={styles.philosophySection}>
+        <Container size="wide">
+          <div className={styles.philosophyGrid}>
+            <div>
+              <span className={styles.subBadge}>Our Philosophy</span>
+              <h2 className={styles.storyHeading}>Solution Mapping Over Solution Selling.</h2>
+            </div>
+            <div>
+              <p className={styles.storyText}>
+                We believe the right solution begins with the right understanding.
+              </p>
+              <p className={styles.storyText}>
+                Every business has different objectives, operational challenges, technology environments and growth priorities. Recommending a tool or technology before understanding those factors can lead to unnecessary complexity and investment.
+              </p>
+              <p className={styles.storyText}>
+                Our approach starts by understanding the business—not by pushing a predefined service.
+              </p>
+              <p className={styles.storyText}>
+                We take the time to understand the challenge, evaluate the existing environment, identify opportunities and map a practical solution that aligns with business priorities.
+              </p>
+              <p className={styles.storyText}>
+                Because the best technology solution is not necessarily the most complicated one. It is the one that solves the right problem.
+              </p>
             </div>
           </div>
         </Container>
       </section>
 
-      {/* Why Businesses Choose Us */}
+      <section className={styles.thinkingSection}>
+        <Container size="wide">
+          <SectionHeading
+            label="HOW WE THINK ABOUT TECHNOLOGY"
+            title="Intelligent Today. Adaptable for Tomorrow."
+            description="Technology continues to evolve, and businesses need solutions that can evolve with it."
+            align="left"
+          />
+
+          <p className={styles.thinkingIntro}>
+            At Grace Technologies, we focus on combining proven engineering practices with emerging technologies such as artificial intelligence and automation. We believe in adopting innovation responsibly, integrating it where it creates genuine value and keeping business requirements at the centre of every decision.
+          </p>
+
+          <div className={styles.principlesGrid}>
+            <div className={styles.principleCard}>
+              <h3>Business-first thinking</h3>
+              <p>Understanding the objective before recommending the technology.</p>
+            </div>
+            <div className={styles.principleCard}>
+              <h3>Practical innovation</h3>
+              <p>Applying AI and automation where they can deliver meaningful value.</p>
+            </div>
+            <div className={styles.principleCard}>
+              <h3>Connected ecosystems</h3>
+              <p>Making applications, platforms and business processes work together.</p>
+            </div>
+            <div className={styles.principleCard}>
+              <h3>Quality-driven engineering</h3>
+              <p>Building with attention to reliability, usability and maintainability.</p>
+            </div>
+            <div className={styles.principleCard}>
+              <h3>Continuous improvement</h3>
+              <p>Helping solutions adapt as business needs change.</p>
+            </div>
+          </div>
+        </Container>
+      </section>
+
       <section className={styles.whySection}>
         <Container size="wide">
           <div className={styles.whyBox}>
             <div className={styles.whyContent}>
-              <span className={styles.subBadge}>PROVEN METHOD</span>
-              <h2 className={styles.whyTitle}>Why Forward-Thinking Leaders Choose Grace Technologies.</h2>
+              <span className={styles.subBadge}>OUR PARTNERSHIP</span>
+              <h2 className={styles.whyTitle}>Building Partnerships, Not Just Delivering Projects.</h2>
               <p className={styles.whyLead}>
-                Our clients enjoy direct access to senior UK strategists coupled with the round-the-clock technical depth of a full engineering team in India. There are no communication barriers, no opaque layers of middlemen, and no compromise on quality.
+                We see technology as an ongoing business enabler, not a one-time implementation.
               </p>
-              <div className={styles.whyActions}>
-                <Button href="/contact" variant="primary" size="lg" icon>
-                  Initiate a Dialogue
-                </Button>
-                <Button href="/partnership" variant="outline" size="lg">
-                  Explore The Partnership
-                </Button>
-              </div>
+              <p className={styles.whyLead}>
+                Our goal is to build long-term working relationships based on transparency, collaboration, accountability and a shared understanding of business outcomes.
+              </p>
+              <p className={styles.whyLead}>
+                From initial discovery and solution design to development, integration and ongoing optimization, we aim to be a dependable technology partner throughout the journey.
+              </p>
             </div>
           </div>
         </Container>
       </section>
 
       <CTASection
-        title="Discover What We Can Build Together."
-        description="Let's discuss your current operational bottlenecks and technical goals with our UK consulting team."
-        primaryCtaText="Speak With Our Team"
+        title="Let&apos;s Build What Moves Your Business Forward."
+        description="Every meaningful transformation starts with understanding where you are today and where you want to go next. Let&apos;s explore the possibilities and map the right technology solution for your business."
+        primaryCtaText="Discuss Your Business Challenge"
         primaryCtaHref="/contact"
       />
     </div>
