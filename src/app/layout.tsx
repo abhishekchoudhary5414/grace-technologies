@@ -31,6 +31,9 @@ export const metadata: Metadata = {
   description: SEO_CONFIG.defaultDescription,
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION || '',
+    other: {
+      'msvalidate.01': process.env.BING_SITE_VERIFICATION || '00F8C69096B5F2E2C1B72C792A6CDD99',
+    },
   },
   icons: {
     apple: SEO_CONFIG.appleTouchIcon,
