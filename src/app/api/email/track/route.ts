@@ -23,8 +23,8 @@ export async function POST(request: NextRequest) {
     const userAgent = request.headers.get('user-agent') || '';
     const referrer = request.headers.get('referer') || result.data.referrer || '';
 
-    // Record click event non-blockingly
-    await recordEmailClick({
+    // Record click event
+    const { error } = await recordEmailClick({
       page_url: result.data.page_url,
       page_path: result.data.page_path,
       referrer,
@@ -32,6 +32,11 @@ export async function POST(request: NextRequest) {
       device_type: result.data.device_type || parseDevice(userAgent),
       operating_system: result.data.operating_system || parseOS(userAgent),
     });
+
+    if (error) {
+      console.error('Email track DB error:', error);
+      return NextResponse.json({ success: false, error }, { status: 500 });
+    }
 
     return NextResponse.json({ success: true });
   } catch (err) {
